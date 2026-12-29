@@ -132,6 +132,82 @@ legend{font-size:11px;font-weight:600;letter-spacing:1.2px;text-transform:upperc
 .honest h3{font-size:24px;margin-bottom:8px}
 .honest p{font-size:15px;color:var(--text-mid);line-height:1.75}
 .cta-band{display:flex;gap:14px;flex-wrap:wrap;margin:28px 0 0}
+html{scroll-padding-top:92px}
+.toc-note{font-size:15px;color:var(--text-muted);line-height:1.7;margin:6px 0 4px;max-width:680px}
+.lesson-list a{color:inherit;text-decoration:none;border-bottom:1.5px solid transparent;transition:border-color .2s,color .2s}
+.lesson-list a:hover{color:var(--amber-deep);border-bottom-color:var(--amber)}
+.lesson{padding:56px 0 6px;border-top:1px solid var(--border);margin-top:52px}
+.lesson .num{font:600 12px 'DM Sans',sans-serif;letter-spacing:2.5px;text-transform:uppercase;color:var(--amber-deep);margin-bottom:10px}
+.lesson h2{font-size:clamp(32px,4vw,46px);margin-bottom:14px}
+.lesson h3{font-size:27px;margin:34px 0 10px}
+.lesson p{font-size:17px;line-height:1.8;color:var(--text-mid);margin-bottom:16px}
+.lesson .lead{font:italic 600 25px/1.4 'Cormorant Garamond',serif;color:var(--green);margin-bottom:22px}
+.lesson em{font-style:italic}
+.pull{border-left:4px solid var(--amber);background:var(--amber-pale);padding:20px 26px;margin:28px 0;font:italic 600 26px/1.35 'Cormorant Garamond',serif;color:var(--green-dark);border-radius:0 8px 8px 0}
+.ask{background:var(--green-pale);border-left:4px solid var(--green-mid);padding:20px 24px;margin:26px 0;border-radius:0 8px 8px 0;font-size:17px;line-height:1.75;color:var(--green-dark)}
+.chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0 24px}
+.chip{background:#fff;border:1px solid var(--border);border-radius:999px;padding:8px 18px;font-size:14px;font-weight:600;color:var(--green-dark)}
+.chip.hot{background:var(--amber-pale);border-color:var(--amber);color:var(--amber-deep)}
+.arr{color:var(--amber-deep);font-weight:700}
+.back{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:26px}
+.back>a:not(.btn){font-size:14px;color:var(--text-muted);text-decoration:none}
+.back>a:not(.btn):hover{color:var(--amber-deep)}
+.back .btn{padding:12px 22px;font-size:14px}
+.cards3{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:16px;margin:24px 0}
+.card{background:#fff;border:1px solid var(--border);border-top:4px solid var(--amber);border-radius:10px;padding:22px}
+.card.amber{background:var(--amber-pale);border-color:var(--amber)}
+.card h4,.qc h4,.levels h4{font:600 24px/1.1 'Cormorant Garamond',serif;color:var(--text-dark);margin-bottom:10px}
+.cards3 .card p{font-size:15px;line-height:1.7;margin-bottom:10px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:8px 0 22px}
+@media(max-width:640px){.two{grid-template-columns:1fr}}
+.two .q{font:italic 600 24px/1.35 'Cormorant Garamond',serif;color:var(--green-dark);margin:0}
+.check{list-style:none;margin:6px 0 18px}
+.check li{padding:10px 0 10px 34px;position:relative;border-bottom:1px solid var(--border);font-size:17px;color:var(--text-mid)}
+.check li::before{content:'';position:absolute;left:4px;top:15px;width:15px;height:15px;border:2px solid var(--amber);border-radius:3px}
+.defn{background:var(--green-dark);color:#fff;border-radius:12px;padding:26px 30px;margin:6px 0 22px;font:600 29px/1.3 'Cormorant Garamond',serif}
+.defn strong{color:var(--amber-light)}
+.nsteps{list-style:none;counter-reset:s;margin:10px 0 22px}
+.nsteps li{counter-increment:s;position:relative;padding:14px 0 14px 54px;border-bottom:1px solid var(--border);font-size:17px;line-height:1.7;color:var(--text-mid)}
+.nsteps li::before{content:counter(s);position:absolute;left:0;top:12px;width:36px;height:36px;border-radius:50%;background:var(--amber);color:#fff;font:700 17px/36px 'DM Sans',sans-serif;text-align:center}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:20px 0}
+.qc{background:#fff;border:1px solid var(--border);border-radius:10px;padding:18px 20px}
+.qc h4{font-size:22px;margin-bottom:6px;color:var(--amber-deep)}
+.qc p{font-size:14.5px!important;line-height:1.65!important;margin:0!important}
+.levels{list-style:none;margin:20px 0 10px}
+.levels li{display:flex;gap:18px;padding:20px 0;border-bottom:1px solid var(--border)}
+.levels .ln{flex:none;width:44px;height:44px;border-radius:50%;background:var(--green-dark);color:var(--amber-light);font:700 21px/44px 'Cormorant Garamond',serif;text-align:center}
+.levels h4{font-size:25px;margin-bottom:4px}
+.levels .sq{font-size:14px!important;font-weight:600;color:var(--amber-deep)!important;line-height:1.5!important;margin-bottom:6px!important}
+.levels p{margin-bottom:0}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 22px}
+.pills span{background:#fff;border:1px solid var(--border);border-radius:999px;padding:9px 18px;font-size:15px;font-weight:500;color:var(--green-dark)}
+.order{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:12px 0 20px}
+.order div{background:#fff;border:1px solid var(--border);border-top:4px solid var(--amber);border-radius:10px;padding:18px 20px}
+.order strong{display:block;font:600 22px 'Cormorant Garamond',serif;color:var(--text-dark);margin-bottom:4px}
+.order span{font-size:14.5px;color:var(--text-muted);line-height:1.6}
+.chartbox{background:#fff;border:1px solid var(--border);border-radius:14px;padding:26px;margin:22px 0;box-shadow:0 4px 30px rgba(30,51,38,.06)}
+.chartbox .field{margin-bottom:8px}
+.chartbox svg{width:100%;height:auto;display:block}
+.scrollx{overflow-x:auto}.scrollx svg{min-width:640px}
+.chartbox svg text{font-family:'DM Sans',sans-serif}
+.chartbox .ax{font-size:11.5px;font-weight:600;letter-spacing:1.4px;fill:#4a5e4e}
+.chartbox .lab{font-size:14px;font-weight:700}
+.chartbox .lab2{font-size:13px;fill:#2e4435}
+.chartbox .halo{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.chartbox .bv{font-size:12.5px;font-weight:700}
+.chart-title{font-size:13px!important;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--text-muted)!important;margin:10px 0 4px!important}
+.verdict{font:600 23px/1.4 'Cormorant Garamond',serif!important;color:var(--green-dark)!important;margin:14px 0 10px!important}
+.fn{font-size:12px!important;line-height:1.65!important;color:var(--text-muted)!important;margin:8px 0 0!important}
+figure.chartbox figcaption{margin-top:6px}
+.decl{background:var(--green-dark);border-radius:14px;padding:34px 38px;margin:10px 0 28px}
+.decl p{font:italic 600 24px/1.4 'Cormorant Garamond',serif!important;color:#fff!important;margin-bottom:12px!important}
+.decl p.last{color:var(--amber-light)!important;margin-top:20px;margin-bottom:0!important}
+.mnote{background:#fff;border:1px solid var(--border);border-left:4px solid var(--amber);border-radius:0 12px 12px 0;padding:24px 28px}
+.sig{display:block;margin-top:10px;font:italic 600 26px 'Cormorant Garamond',serif;color:var(--green-dark)}
+.bookcall{background:var(--amber-pale);border:1px solid var(--amber);border-radius:12px;padding:24px 28px;margin:44px 0 0}
+.bookcall h3{font-size:26px;margin-bottom:6px}
+.bookcall p{font-size:15.5px;line-height:1.7;color:var(--text-mid);margin-bottom:14px}
+
 /* footer */
 footer{background:var(--green-dark);padding:44px 5% 32px;border-top:2px solid rgba(232,147,10,.25)}
 .foot-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px}
@@ -267,12 +343,253 @@ footer{background:var(--green-dark);padding:44px 5% 32px;border-top:2px solid rg
     <p>Everything on this page is what I&rsquo;ve learned, and am still learning, as I build the life and legacy I&rsquo;m designing. You don&rsquo;t have to have it figured out to start. You have to be willing to be honest with yourself, to learn, and to do the work to build.</p>
     <p class="ai">The video you watched features an AI-generated version of me.</p>
   </div>
-  <div class="toc">
+  <div class="toc" id="lessons">
     <div class="eyebrow dark">The lessons</div>
     <h2>Eight lessons</h2>
-    <ol class="lesson-list"><li><div class="n">1</div><div><h3>The Default Path</h3><p>What it is, why it depends on flawless execution for decades, and what it really takes to fund a $120,000-a-year life.</p></div></li><li><div class="n">2</div><div><h3>Why working hard isn&rsquo;t enough</h3><p>The math of the start date: three people, the same savings, different outcomes, and why you can&rsquo;t simply earn your way out of it.</p></div></li><li><div class="n">3</div><div><h3>The three holds</h3><p>Why people stay on the path even after they see it: the bribe, social gravity, and the missing map.</p></div></li><li><div class="n">4</div><div><h3>Producer vs. Builder</h3><p>Production creates income. Building creates freedom. The four ways to earn, and what it means to think like an architect.</p></div></li><li><div class="n">5</div><div><h3>Wealth Equivalence</h3><p>Building the net profit a multi-million-dollar portfolio would produce, and the test every asset has to pass: leveraged, self-managing, portable.</p></div></li><li><div class="n">6</div><div><h3>Your FIN number</h3><p>How to calculate it, why we multiply by 25, where the 4% rule of thumb has limits, and a worked example.</p></div></li><li><div class="n">7</div><div><h3>The seven-level map</h3><p>Each level in depth, and how to score yourself honestly.</p></div></li><li><div class="n">8</div><div><h3>The vehicle isn&rsquo;t the destination</h3><p>How to judge any opportunity, and where licenses, business development and a standard background check fit in.</p></div></li></ol>
+    <p class="toc-note">Two people run through these lessons: David, a top-producing real estate agent who just lost an eleven-week deal, and Sandra, laid off after nine years. They&rsquo;re composite characters, and their full stories are in the free book.</p>
+    <ol class="lesson-list">
+      <li><div class="n">1</div><div><h3><a href="#lesson-1">The Default Path</a></h3><p>What it is, what it gives you, and what it was never built to do.</p></div></li>
+      <li><div class="n">2</div><div><h3><a href="#lesson-2">Why working hard isn&rsquo;t enough</a></h3><p>The math of the start date. Run it with your own number.</p></div></li>
+      <li><div class="n">3</div><div><h3><a href="#lesson-3">The three holds</a></h3><p>Why people stay on the path even after they see it: the bribe, social gravity, and the missing map.</p></div></li>
+      <li><div class="n">4</div><div><h3><a href="#lesson-4">Producer vs. Builder</a></h3><p>Income is real. It just isn&rsquo;t progress. The questions a builder asks at year-end.</p></div></li>
+      <li><div class="n">5</div><div><h3><a href="#lesson-5">Wealth Equivalence</a></h3><p>Funding your ideal lifestyle through what you build and own, and the six-question filter for any opportunity.</p></div></li>
+      <li><div class="n">6</div><div><h3><a href="#lesson-6">Your FIN number</a></h3><p>How to calculate it, why we multiply by 25, and where the rule of thumb has limits.</p></div></li>
+      <li><div class="n">7</div><div><h3><a href="#lesson-7">The seven-level map</a></h3><p>Each level in depth, and how to find yours honestly.</p></div></li>
+      <li><div class="n">8</div><div><h3><a href="#lesson-8">The vehicle isn&rsquo;t the destination</a></h3><p>How to judge any opportunity, and where licenses fit in.</p></div></li>
+    </ol>
   </div>
-  <div class="honest">
+
+  <!-- LESSON 1 -->
+  <section class="lesson" id="lesson-1">
+    <div class="num">Lesson 1</div>
+    <h2>The Default Path</h2>
+    <p class="lead">Almost everyone is handed the same path, whether or not anyone ever says it out loud.</p>
+    <div class="chips" aria-label="The Default Path: School, Career, Work, Sacrifice, Save, Retire">
+      <span class="chip">School</span><span class="arr">&rarr;</span><span class="chip">Career</span><span class="arr">&rarr;</span><span class="chip">Work</span><span class="arr">&rarr;</span><span class="chip hot">Sacrifice</span><span class="arr">&rarr;</span><span class="chip">Save</span><span class="arr">&rarr;</span><span class="chip">Retire</span>
+    </div>
+    <p>Nobody sits you down and reads you those six words. You absorb the path the way you absorb a language: by being surrounded by people speaking it as if it&rsquo;s the only one that exists.</p>
+    <p>The first four steps rarely raise an eyebrow. The fifth is where the path asks for more than it admits. <em>Live beneath your means.</em> It sounds like discipline, and for a while it is. The trouble starts when &ldquo;for a while&rdquo; quietly becomes &ldquo;for the duration.&rdquo; The vacation you postpone becomes the vacation you stop planning. The <em>beneath</em> becomes permanent, and the means it&rsquo;s measured against never grows to meet it, because there&rsquo;s always another year of saving standing between you and the life the sacrifice was supposed to fund.</p>
+    <h3>The path isn&rsquo;t evil</h3>
+    <p>It gives real things: a paycheck on schedule, health insurance, a 401(k) match that&rsquo;s genuinely free money, a title people recognize, and structure when structure is what a person needs. For many people, for a long time, it works. Bills get paid, kids get raised, houses get bought.</p>
+    <p>The problem is that it was never built around you specifically. It was built around other people&rsquo;s need for predictability: institutions that need a workforce that shows up on Monday, an economy that needs consistent spenders, a retirement system that needs forty years of contributions to produce the number it promises. It&rsquo;s optimized for stability at scale, and you happen to be standing inside it.</p>
+    <div class="pull">Most people didn&rsquo;t design their life. They accumulated one.</div>
+    <h3>Walking it on purpose</h3>
+    <p>Not everyone on the path is drifting. Some walk in with their eyes open: two professionals who decide early that two incomes will fund one lifestyle, and let the difference build for thirty-five years. They chose it, named its price in advance, and paid it without resentment. That isn&rsquo;t the path trapping anyone. It&rsquo;s the path used the way a builder uses any vehicle.</p>
+    <p>Sandra&rsquo;s nine years weren&rsquo;t a mistake. She succeeded at the path exactly as it&rsquo;s built to be succeeded at: she showed up, got better, earned raises and a reputation for being reliable. The path gave back what it promises, a paycheck, with no ownership of anything behind it, right up until a decision made three floors above her desk ended nine years in a fifteen-minute meeting.</p>
+    <div class="ask">The question isn&rsquo;t whether the Default Path is good or bad. It&rsquo;s smaller, and harder to answer honestly: <strong>am I walking this path on purpose, or by default?</strong></div>
+    <p class="back"><a class="btn dark" href="#calculator">See what the default way costs for your life</a> <a href="#lessons">Back to the lessons &uarr;</a></p>
+  </section>
+
+  <!-- LESSON 2 -->
+  <section class="lesson" id="lesson-2">
+    <div class="num">Lesson 2</div>
+    <h2>Why working hard isn&rsquo;t enough</h2>
+    <p class="lead">Same goal. Same discipline. The only thing that changes is when you start.</p>
+    <p>Here&rsquo;s the same goal, financial independence by 65, priced at every starting age. Put in your own number and the most you could realistically save each month, and watch where the bars cross the line.</p>
+    <div class="chartbox" id="runway">
+      <div class="grid2">
+        <div class="field"><label class="lbl" for="rg">Your number (FIN)</label><div class="money"><span>$</span><input id="rg" type="text" inputmode="numeric" autocomplete="off" value="3,000,000"></div></div>
+        <div class="field"><label class="lbl" for="rs">What you could save each month</label><div class="money"><span>$</span><input id="rs" type="text" inputmode="numeric" autocomplete="off" value="3,000"></div></div>
+      </div>
+      <p class="chart-title">Monthly amount needed to reach your number by 65, by the age you start</p>
+      <svg id="runway-svg" viewBox="0 0 760 350" role="img" aria-label="Bar chart of the monthly savings needed at each starting age"></svg>
+      <p class="verdict" id="runway-verdict" aria-live="polite"></p>
+      <p class="fn">Educational illustration only, in today&rsquo;s dollars. Assumes a steady 9% average annual return and 3% inflation, applied evenly every year, and the same real amount saved every month until 65. Actual results vary and can be negative; taxes and fees are not included. Not a prediction or guarantee, and not investment, tax or legal advice.</p>
+    </div>
+    <p>Notice the shape. In this illustration, each decade of delay roughly doubles the monthly amount at first, and the last two decades climb steeply. Nothing about the goal changed. Only the runway left to reach it did.</p>
+    <h3>The part the math doesn&rsquo;t advertise</h3>
+    <p>Every one of those numbers assumes nothing interrupts it: the same amount, every month, for decades. No gap, no early withdrawal, no pause when a job disappears or a market drops at exactly the wrong time. A plan that only works if nothing ever goes wrong isn&rsquo;t really a plan. It&rsquo;s a bet with an unstated condition attached. Sandra didn&rsquo;t choose her interruption. That&rsquo;s the point.</p>
+    <h3>Not a reason to give up</h3>
+    <p>The goal doesn&rsquo;t become wrong. It becomes a different kind of problem, one that saving alone may not solve, no matter how far beneath your means you&rsquo;re willing to live. That&rsquo;s what the rest of these lessons are about.</p>
+    <div class="pull">When the default path runs out of runway, if the goal doesn&rsquo;t change, the path has to.</div>
+    <p class="back"><a href="#lessons">Back to the lessons &uarr;</a></p>
+  </section>
+
+  <!-- LESSON 3 -->
+  <section class="lesson" id="lesson-3">
+    <div class="num">Lesson 3</div>
+    <h2>The three holds</h2>
+    <p class="lead">If the Default Path were only bad, leaving it would be easy. So why do intelligent, hardworking people who see the problem clearly still not move?</p>
+    <p>The answer isn&rsquo;t one thing. It&rsquo;s three, and they rarely show up one at a time.</p>
+    <div class="cards3">
+      <div class="card"><h4>The bribe</h4><p><strong>The trap isn&rsquo;t misery. It&rsquo;s comfort.</strong></p><p>For nine years Sandra&rsquo;s paycheck felt like proof she was doing things right. Direct deposit every other Friday starts to feel like a law of nature instead of what it is: a decision someone else keeps making on your behalf. The insurance, the match, the PTO were all real. That&rsquo;s why it works. And sometimes you don&rsquo;t get to choose whether to leave the comfort. Sometimes it leaves you.</p></div>
+      <div class="card"><h4>Social gravity</h4><p><strong>Nobody has to be malicious.</strong></p><p>Nobody is holding David back. His broker and his friends at the closing dinners are congratulating a genuinely successful guy using the only measuring stick they have: production. But every congratulation is also, quietly, a vote for the status quo. Your movement can surface someone else&rsquo;s stillness, and comfortable people tend to reach, gently, for whatever keeps things the way they are.</p></div>
+      <div class="card"><h4>The missing map</h4><p><strong>People don&rsquo;t fear change. They fear uncertainty.</strong></p><p>&ldquo;Build something&rdquo; isn&rsquo;t a plan. Build what? With what money, what skill, what hour of what day? Nobody hands you a map when you stop walking the one you were given. You don&rsquo;t need certainty. Nobody gets that. You need direction: not just that you&rsquo;re building, but toward what.</p></div>
+    </div>
+    <h3>The declaration</h3>
+    <p>There&rsquo;s a moment when the decision gets made. Not a grand announcement, just a quiet internal shift, small enough to miss. For Sandra, it came around the fourth or fifth day of not filling out that application. She finally let herself finish the sentence: <em>I don&rsquo;t need another year. I need another level.</em></p>
+    <p>David had his version of the same night. Then his phone rang the next morning: a new client, a good lead, the familiar rush. <em>This is what I do.</em> And he got back to work. That doesn&rsquo;t make him weaker. His moment simply didn&rsquo;t survive contact with a Tuesday. It was never really about willpower. It&rsquo;s about whether anything interrupts you before it takes hold.</p>
+    <p>A declaration without direction is just motivation, and motivation fades. Declaring is a moment. Building is a hundred ordinary Tuesdays after the moment has worn off.</p>
+    <div class="ask">Are you someone who invests in yourself consistently, whether or not the moment feels significant? Not the night you declared something. The ordinary Tuesday eight months later, when nobody&rsquo;s watching.</div>
+    <p class="back"><a href="#lessons">Back to the lessons &uarr;</a></p>
+  </section>
+
+  <!-- LESSON 4 -->
+  <section class="lesson" id="lesson-4">
+    <div class="num">Lesson 4</div>
+    <h2>Producer vs. Builder</h2>
+    <p class="lead">The declaration doesn&rsquo;t create leverage. What it does is mark a fork.</p>
+    <div class="two">
+      <div class="card"><h4>A Producer asks</h4><p class="q">&ldquo;How much can I earn?&rdquo;</p></div>
+      <div class="card amber"><h4>A Builder asks</h4><p class="q">&ldquo;What can I build that keeps creating value after I stop touching it?&rdquo;</p></div>
+    </div>
+    <p>Nobody announces which one they are. You can only tell by what they measure at the end of the year.</p>
+    <h3>David&rsquo;s year-end review</h3>
+    <p>David is sitting in his car after a closing. Good clients, a clean transaction, a commission that lands in a couple of weeks. He feels good for about a minute. Then he catches himself doing the math: the same effort as the deal that fell through last spring. This one just happened to close. From the outside it&rsquo;s a great year, twenty-some transactions, solid income. And the question from the passenger seat comes back: <em>how many more times am I willing to restart this clock?</em></p>
+    <p>There&rsquo;s a quieter part he doesn&rsquo;t say out loud. Resetting the clock isn&rsquo;t getting easier. More competition for the same listings. More marketing spend just to stay visible. The same twenty-five deals take more out of him at forty than they did at thirty. Staying in place is not free to maintain, which means standing still was never actually standing still.</p>
+    <h3>Sandra&rsquo;s year-end review</h3>
+    <p>A few months after the layoff, Sandra doesn&rsquo;t measure a year the way she used to. She used to ask what she earned. Now she asks a longer list of questions, on purpose, with a notebook in front of her instead of a spreadsheet:</p>
+    <ul class="check">
+      <li>What did I build this year?</li>
+      <li>What did I systemize?</li>
+      <li>What did I delegate, and to whom?</li>
+      <li>What do I actually own now that I didn&rsquo;t own in January?</li>
+      <li>What kept running while I wasn&rsquo;t the one running it?</li>
+      <li>What did I learn that I didn&rsquo;t know twelve months ago?</li>
+      <li>What level am I actually on, and what does the next one require?</li>
+    </ul>
+    <p>Some of her answers are still thin. Some are blank. She hasn&rsquo;t built anything yet, and she isn&rsquo;t going to pretend she has. But there are real questions now, where a year ago there was just a number.</p>
+    <div class="ask">David keeps mistaking income for progress. It&rsquo;s an easy mistake. Income is real: it pays the mortgage and it proves he&rsquo;s good at what he does, and there&rsquo;s nothing dishonest about being proud of it. <strong>Try answering the seven questions above for your own last twelve months.</strong></div>
+    <p class="back"><a href="#lessons">Back to the lessons &uarr;</a></p>
+  </section>
+
+  <!-- LESSON 5 -->
+  <section class="lesson" id="lesson-5">
+    <div class="num">Lesson 5</div>
+    <h2>Wealth Equivalence</h2>
+    <p class="lead">If money were no object, how would you actually spend your time? And what would it take to fund that life?</p>
+    <div class="defn"><strong>Wealth Equivalence</strong> is funding your ideal lifestyle through what you build and own.</div>
+    <p>Not &ldquo;getting rich.&rdquo; Not a net worth number from a magazine article about what a comfortable retirement supposedly costs. A specific answer to a specific question: what does the life you actually want require, and what has to exist, built or owned in your name, to pay for it whether or not you personally show up that day?</p>
+    <h3>Four questions, in order</h3>
+    <ol class="nsteps">
+      <li><strong>What&rsquo;s the lifestyle?</strong> Not &ldquo;more freedom.&rdquo; The actual day: where you live, how you spend a Tuesday, who&rsquo;s around, what you do and don&rsquo;t do for work. Specific enough to describe out loud.</li>
+      <li><strong>When do you want to start living it?</strong> Not someday. A real date. Almost everyone skips this one, and skipping it is how someday quietly turns into a decade, then two.</li>
+      <li><strong>What will it cost to fund?</strong> A real monthly number, in today&rsquo;s dollars. The actual housing and everything else that life requires. Not a comfortable guess.</li>
+      <li><strong>How will you fund it?</strong> Not &ldquo;I&rsquo;ll save enough.&rdquo; What, specifically, built, owned, or invested, produces that number reliably without a new transaction every time?</li>
+    </ol>
+    <p>The Default Path answers this differently: sacrifice now, hope later. Live beneath your means for thirty or forty years and trust that whatever has accumulated by 65 will be enough for whatever life is left. Sometimes it is. Wealth Equivalence is the alternative: build or own something that funds the life directly, on purpose, instead of hoping a retirement account catches up to a life you postponed defining.</p>
+    <figure class="chartbox"><div class="scrollx">
+      <svg viewBox="0 0 760 330" role="img" aria-label="Conceptual chart: the Default Path pays nothing usable until retirement and then all at once, while an income-producing asset can begin paying years in.">
+        <text x="70" y="22" class="ax">USABLE INCOME</text>
+        <rect x="250" y="40" width="405" height="240" fill="#fdf0d0" opacity=".55"/>
+        <line x1="70" y1="40" x2="70" y2="280" stroke="#4a5e4e" stroke-width="1.5"/>
+        <line x1="70" y1="280" x2="730" y2="280" stroke="#4a5e4e" stroke-width="1.5"/>
+        <line x1="70" y1="130" x2="730" y2="130" stroke="#4a5e4e" stroke-width="1.5" stroke-dasharray="2 6"/>
+        <text x="78" y="120" class="ax halo">LIFESTYLE FUNDED</text>
+        <path d="M70 280 H655 C662 280 664 92 670 80 L725 76" fill="none" stroke="#2d4a35" stroke-width="4" stroke-linecap="round"/>
+        <path d="M70 280 C130 279 200 240 250 130 C280 85 420 74 725 62" fill="none" stroke="#e8930a" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="250" cy="130" r="7" fill="#fff" stroke="#a85f00" stroke-width="3"/>
+        <circle cx="670" cy="80" r="7" fill="#fff" stroke="#2d4a35" stroke-width="3"/>
+        <text x="300" y="52" class="lab" fill="#a85f00">Wealth Equivalence: income from something you built and own</text>
+        <text x="262" y="156" class="lab2 halo">Usable income can begin years in</text>
+        <text x="452" y="232" text-anchor="middle" class="ax">YEARS WHERE ONE PATH PAYS AND THE OTHER DOESN&rsquo;T YET</text>
+        <text x="640" y="268" text-anchor="end" class="lab" fill="#2d4a35">The Default Path: nothing usable until the very end</text>
+        <text x="648" y="150" text-anchor="end" class="lab2 halo">All at once, at retirement</text>
+        <text x="70" y="308" class="ax">TODAY</text>
+        <text x="730" y="308" text-anchor="end" class="ax">RETIREMENT (DEFAULT PATH)</text>
+      </svg></div>
+      <figcaption class="fn">Conceptual illustration, not data and not a projection. Building an income-producing asset takes real work, time and risk, and may not succeed. No income or timeline is guaranteed.</figcaption>
+    </figure>
+    <p>The Default Path pays nothing usable until the number is fully accumulated, then all at once. An income-producing asset can begin paying years into building it, not decades. It&rsquo;s available anytime, by choice, or once the Default Path&rsquo;s runway is gone, by necessity.</p>
+    <h3>Destination first. Then the filter.</h3>
+    <p>Before you can judge whether an opportunity hits the target, you need to know what the target is. Most people skip that and go straight to evaluating whatever&rsquo;s in front of them, which is how a person spends a decade building leverage toward a life they never defined. Once you have your destination, here are six questions to test any opportunity against:</p>
+    <div class="qgrid">
+      <div class="qc"><h4>Leverage</h4><p>Does this let people, systems, or technology carry weight without you physically present, or does output still scale one-to-one with your hours?</p></div>
+      <div class="qc"><h4>Ownership</h4><p>Do you hold real equity, intellectual property, or a contractual claim to recurring revenue, or are you paid for output with no residual claim once the work is done?</p></div>
+      <div class="qc"><h4>Recurrence</h4><p>Does it pay again without a new transaction each time, or does the meter reset the moment you stop?</p></div>
+      <div class="qc"><h4>Durability</h4><p>Does it survive you being sick, on vacation, or simply gone for a month?</p></div>
+      <div class="qc"><h4>Access cost</h4><p>What capital, skill, experience, or mentorship does entry actually require? Honestly, not aspirationally.</p></div>
+      <div class="qc"><h4>Time horizon</h4><p>How long, realistically, before this produces income independent of your labor?</p></div>
+    </div>
+    <p>This filter is how you tell an opportunity that actually moves you toward leverage from one that&rsquo;s just Level 1 wearing a nicer title.</p>
+    <p class="back"><a class="btn dark" href="#calculator">Put a number on your ideal life</a> <a href="#lessons">Back to the lessons &uarr;</a></p>
+  </section>
+
+  <!-- LESSON 6 -->
+  <section class="lesson" id="lesson-6">
+    <div class="num">Lesson 6</div>
+    <h2>Your FIN number</h2>
+    <p class="lead">You can&rsquo;t hit a target you&rsquo;ve never defined.</p>
+    <p>FIN stands for <strong>Financial Independence Number</strong>: roughly, the amount that, invested, could fund your ideal lifestyle without a paycheck. It&rsquo;s the Default Path&rsquo;s price tag for the life you described in Lesson 5.</p>
+    <ol class="nsteps">
+      <li><strong>Price one year of your ideal life,</strong> in today&rsquo;s dollars. Not what you spend now. What it would cost to live the life you described.</li>
+      <li><strong>Multiply by 25.</strong> That&rsquo;s your FIN number. Example: $120,000 a year &times; 25 = $3,000,000.</li>
+      <li><strong>Translate it to Wealth Equivalence.</strong> The same $120,000 a year, earned as net profit from something you build and own, is $10,000 a month. Same freedom, built differently.</li>
+    </ol>
+    <h3>Where 25 comes from, and where it stops working</h3>
+    <p>Multiplying by 25 is the same as assuming you can withdraw about 4% of the total in the first year, then adjust for inflation. That &ldquo;4% rule of thumb&rdquo; grew out of studies of historical U.S. retirements over roughly thirty years. It&rsquo;s a useful way to make a target visible. It&rsquo;s not a guarantee.</p>
+    <p>Retirements that last longer than thirty years, taxes, fees, healthcare costs, and a bad stretch of markets early on can all push the real number higher, and many planners use a lower withdrawal rate for long horizons, which means a bigger number. Treat your FIN number as a starting point for a real plan with your own advisors, not a prediction.</p>
+    <div class="ask">The point of the number isn&rsquo;t precision. It&rsquo;s that the question stops being vague. <strong>Once you can see the target, you can ask whether the path you&rsquo;re on is aimed at it.</strong></div>
+    <p class="back"><a class="btn dark" href="#calculator">Find your FIN number</a> <a href="#lessons">Back to the lessons &uarr;</a></p>
+  </section>
+
+  <!-- LESSON 7 -->
+  <section class="lesson" id="lesson-7">
+    <div class="num">Lesson 7</div>
+    <h2>The seven-level map</h2>
+    <p class="lead">Not a metaphor. An actual place to stand and locate yourself.</p>
+    <p>The Map isn&rsquo;t a ranking of human worth, and it isn&rsquo;t a ladder everyone is required to climb to the top of. Plenty of people live good, full lives at Level 3. The point is to answer a question you can&rsquo;t answer without it: <strong>what level are you on right now, and what does the next one require?</strong></p>
+    <ol class="levels">
+      <li><div class="ln">1</div><div><h4>Income</h4><p class="sq">Shift: learn to produce. Question: what can I earn?</p><p>You trade time for money, directly. Nothing you did yesterday pays you again today. For someone who&rsquo;s very good at this level, proficiency starts to feel like progress.</p></div></li>
+      <li><div class="ln">2</div><div><h4>Development</h4><p class="sq">Shift: become more valuable. Question: how can I become more valuable?</p><p>Skills, credentials, reputation. It makes you worth more per hour, but more valuable is not the same as more free. The ceiling moves. The structure underneath it doesn&rsquo;t.</p></div></li>
+      <li><div class="ln">3</div><div><h4>Authority</h4><p class="sq">Shift: become trusted. Question: why would opportunities come to me?</p><p>Referrals, inbound opportunities, people asking for you specifically. It&rsquo;s real, and it&rsquo;s close to the edge of what a job, or a business built on your own production, can give you.</p></div></li>
+      <li><div class="ln">4</div><div><h4>Distribution</h4><p class="sq">Shift: build leverage through people, systems, technology, and reach. Question: how can my effort multiply?</p><p>Working <em>on</em> it, not just <em>in</em> it: building the people, systems, and reach that let it produce without your hands on it every time.</p></div></li>
+      <li><div class="ln">5</div><div><h4>Asset Development</h4><p class="sq">Shift: build and acquire things that produce beyond your labor. Question: what happens to my income if I stop showing up?</p><p>At Levels 1 through 4 the honest answer is some version of &ldquo;it slows down or stops.&rdquo; At Level 5, it starts to change. Income pays you once. Assets can continue paying you repeatedly.</p></div></li>
+      <li><div class="ln">6</div><div><h4>Freedom</h4><p class="sq">Shift: your time becomes yours. Question: can I choose how I spend my time without my economic engine immediately stopping?</p><p>Freedom isn&rsquo;t retirement, and it isn&rsquo;t the absence of work. It&rsquo;s the presence of choice: the difference between <em>I want to work on this</em> and <em>I have to.</em></p></div></li>
+      <li><div class="ln">7</div><div><h4>Legacy</h4><p class="sq">Shift: impact that outlives you. Question: what continues because I built it?</p><p>The far end of the Map, and genuinely far. The title is claimed in a moment. The legacy is built over time. It&rsquo;s less a level you finish than a direction you keep facing.</p></div></li>
+    </ol>
+    <h3>The structural truth</h3>
+    <p>Level 4 requires leverage: people, systems, or reach that belong to <em>you</em>, not to whoever&rsquo;s paying you. Level 5 requires owning something that produces without your labor. A job doesn&rsquo;t grant either by design, no matter how good you are or how trusted you become inside it. Neither does a business built on personal production, since commission income is still time sold in units, just with better branding. That isn&rsquo;t a failure of the people who stay. It&rsquo;s a ceiling built into the structure itself.</p>
+    <h3>How long does real movement take?</h3>
+    <p>Honestly: it depends on the vehicle and the person, and it&rsquo;s never a straight line. A reasonable range for meaningful movement into ownership, Level 4 or 5, is years, commonly three to five for people who build with real intent, set against the thirty or forty years the Default Path asks you to wait. That isn&rsquo;t a promise of speed or of any result. It&rsquo;s a comparison to the alternative you&rsquo;re already living inside.</p>
+    <div class="ask">Where are you on this Map right now? Not where you&rsquo;d like to be. Where you actually are. That&rsquo;s harder to answer honestly than it looks, which is exactly why it&rsquo;s worth answering.</div>
+    <p class="back"><a class="btn dark" href="#questionnaire">Find your starting point</a> <a href="#lessons">Back to the lessons &uarr;</a></p>
+  </section>
+
+  <!-- LESSON 8 -->
+  <section class="lesson" id="lesson-8">
+    <div class="num">Lesson 8</div>
+    <h2>The vehicle isn&rsquo;t the destination</h2>
+    <p class="lead">There are a lot of legitimate vehicles for building past Level 3. None of them is the right answer for everyone.</p>
+    <div class="pills"><span>Real estate</span><span>Financial services</span><span>Investing</span><span>Content and media</span><span>Building or buying a business</span><span>Licensing something you already know how to do</span></div>
+    <p>Anyone who tells you otherwise is further along in explaining their own vehicle than in understanding yours. The right one depends entirely on where you&rsquo;re starting from.</p>
+    <h3>Access cost, and what it pays once you&rsquo;re in</h3>
+    <p>Real estate requires different starting resources than building an audience. Buying an existing business requires different capital than starting one. Financial services rewards a different set of relationships than content does. None of that is a flaw. It&rsquo;s just true, and pretending otherwise wastes your time and often your money.</p>
+    <p>Getting in is only half the honest picture. What a vehicle actually pays once you&rsquo;re inside deserves the same scrutiny. Some categories have real ceilings on income no matter how well you execute. Some require ongoing capital just to keep operating. Some are volatile in ways that make recurring, durable income harder to achieve even with real leverage. None of that makes a vehicle wrong. The economics of operating inside it matter as much as the cost of getting in.</p>
+    <p>One more filter worth running on any category: <strong>does it solve for something that doesn&rsquo;t go away?</strong> Not a trend. A need that persists through economic cycles because it was never optional: shelter, money itself, health. Categories built on durable, non-optional need tend to survive downturns that trend-driven categories don&rsquo;t.</p>
+    <h3>The order matters</h3>
+    <div class="order">
+      <div><strong>1. Destination</strong><span>What life, funded by what, starting when.</span></div>
+      <div><strong>2. The Map</strong><span>What level that requires, and the honest gap from here.</span></div>
+      <div><strong>3. The vehicle</strong><span>Whatever clears the filter, given what you&rsquo;re honestly starting with.</span></div>
+    </div>
+    <p>Getting the order backward is how people end up two years into a vehicle that was never going to get them anywhere near the life they were trying to fund.</p>
+    <h3>A word on licenses</h3>
+    <p>Some vehicles require a license or registration, such as real estate, insurance, investments, mortgage origination, and title. That&rsquo;s why the questionnaire asks what you hold and whether you&rsquo;d be willing to get one. It isn&rsquo;t there to screen anyone. It&rsquo;s there so we can help you find a starting point from where you are. Getting licensed involves an application and, for some licenses, a standard background check, and we&rsquo;ll walk you through what&rsquo;s involved so there are no surprises.</p>
+    <div class="pull">The vehicle was never the destination. It&rsquo;s just the thing you&rsquo;re driving.</div>
+    <p class="back"><a href="#lessons">Back to the lessons &uarr;</a></p>
+  </section>
+
+  <!-- DECLARATION + NOTE -->
+  <section class="lesson" id="declaration">
+    <div class="num">Your declaration</div>
+    <h2>Read it out loud. If it&rsquo;s true, it&rsquo;s yours.</h2>
+    <div class="decl">
+      <p>I will no longer allow my life to be designed entirely by default.</p>
+      <p>I will define the life I want before deciding what it should cost.</p>
+      <p>I will build toward Wealth Equivalence, not simply accumulate income.</p>
+      <p>I will seek ownership, leverage, and assets rather than depending entirely on my personal production.</p>
+      <p>I understand that the vehicle is not the destination.</p>
+      <p>I understand that freedom requires responsibility.</p>
+      <p>I understand that the person I become is part of what I build.</p>
+      <p>I don&rsquo;t need to know every step. I need to decide where I&rsquo;m going.</p>
+      <p class="last">I&rsquo;m done accumulating. I&rsquo;m starting to build.</p>
+    </div>
+    <p class="mnote">I want to be honest about something. I&rsquo;m not writing this from the finish line. I&rsquo;m four levels into the same climb these lessons describe: Distribution, working toward Asset Development, a few years in, and still a few years from anything I&rsquo;d call arrived. I have weeks when the responsibility of what I&rsquo;ve built feels heavier than the freedom it&rsquo;s supposedly buying me. What I do have is proof the Map works the way I&rsquo;ve described it, because I can point to exactly where I am on it. I&rsquo;m writing from a few levels up, still climbing. <span class="sig">Mark</span></p>
+  </section>
+
+  <div class="bookcall"><h3>Prefer to read it?</h3><p>The free book, <em>A Life Designed, Not Accumulated</em>, tells David&rsquo;s and Sandra&rsquo;s stories in full and walks through the same ideas at your own pace.</p><a class="btn ghost onlight booklink" href="#">Get the free book</a></div>
+  <div class="honest" id="honest">
     <h3>The honest part</h3>
     <p>Building anything of value takes real work, time and risk, and no income or result is guaranteed. The numbers in the video and the calculator are illustrations and personal targets, not promises. Some licenses involve an application and a standard background check; we&rsquo;ll walk you through what&rsquo;s involved so there are no surprises.</p>
   </div>
@@ -366,15 +683,50 @@ $("qform").addEventListener("submit",async e=>{
 document.querySelectorAll(".booklink").forEach(b=>{
   if(CONFIG.BOOK_URL){b.href=CONFIG.BOOK_URL;b.target="_blank";b.rel="noopener"} else {b.addEventListener("click",e=>e.preventDefault())}
 });
+/* learn-more: runway chart */
+const fmt=n=>Math.round(n).toLocaleString("en-US");
+const num=v=>Number(String(v||"").replace(/[^0-9.]/g,""))||0;
+function need(goal,age){const n=(65-age)*12,r=(1.09/1.03-1)/12;return goal*r/(Math.pow(1+r,n)-1)}
+function drawRunway(){
+  const goal=num($("rg").value),cap=num($("rs").value),svg=$("runway-svg"),vd=$("runway-verdict");
+  if(!goal||!cap){svg.innerHTML="";vd.textContent="Enter your number and a monthly amount to see the chart.";return}
+  const nar=window.innerWidth<640,W=nar?400:760,H=nar?400:372,fs=nar?17:12.5,ages=nar?[22,32,42,52,62]:[22,27,32,37,42,47,52,57,62];
+  const x0=nar?8:30,x1=W-(nar?8:20),base=H-(nar?96:76),top=nar?34:30,ph=base-top,ymax=cap*3,step=(x1-x0)/ages.length,bw=Math.min(52,step-14);
+  svg.setAttribute("viewBox","0 0 "+W+" "+H);
+  const cy=base-cap/ymax*ph;let s="";
+  ages.forEach((a,i)=>{
+    const v=need(goal,a),clip=v>ymax,h=Math.min(v,ymax)/ymax*ph,x=x0+i*step+(step-bw)/2,y=base-h,ok=v<=cap,cx=x+bw/2;
+    const t="$"+(v>=10000?Math.round(v/1000)+"k":fmt(v));
+    s+='<rect x="'+x+'" y="'+y+'" width="'+bw+'" height="'+h+'" rx="6" fill="'+(ok?"#3a5c43":"#e8930a")+'"/>';
+    if(clip)s+='<polygon points="'+x+','+(y+12)+' '+(x+bw)+','+(y+4)+' '+(x+bw)+','+(y+10)+' '+x+','+(y+18)+'" fill="#fff"/>';
+    s+='<text x="'+cx+'" y="'+(base+fs+8)+'" text-anchor="middle" class="ax" style="font-size:'+fs+'px">'+a+'</text>';
+    s+='<text x="'+cx+'" y="'+(base+2*fs+14)+'" text-anchor="middle" class="bv" style="font-size:'+fs+'px" fill="#1a2e1e">'+t+'</text>';
+  });
+  s+='<line x1="'+x0+'" y1="'+base+'" x2="'+x1+'" y2="'+base+'" stroke="#4a5e4e" stroke-width="1.5"/>';
+  s+='<line x1="'+x0+'" y1="'+cy+'" x2="'+x1+'" y2="'+cy+'" stroke="#1a2e1e" stroke-width="2.5" stroke-dasharray="2 6"/>';
+  s+='<text x="'+(x0+4)+'" y="'+(cy-9)+'" class="lab halo" style="font-size:'+(nar?15:14)+'px" fill="#1a2e1e">Your monthly savings: $'+fmt(cap)+'</text>';
+  s+='<text x="'+((x0+x1)/2)+'" y="'+(H-8)+'" text-anchor="middle" class="ax" style="font-size:'+(nar?13:11.5)+'px">AGE YOU START SAVING (GOAL: AGE 65)</text>';
+  svg.innerHTML=s;
+  let N=null;for(let a=18;a<=64;a++){if(need(goal,a)<=cap)N=a}
+  if(N===null)vd.textContent="At $"+fmt(cap)+" a month, saving alone doesn\u2019t reach $"+fmt(goal)+" by 65 even starting at 18. The goal hasn\u2019t changed. The path has to.";
+  else if(N>=64)vd.textContent="At $"+fmt(cap)+" a month, saving alone reaches $"+fmt(goal)+" by 65 from almost any starting age.";
+  else vd.textContent="At $"+fmt(cap)+" a month, saving alone reaches $"+fmt(goal)+" by 65 only if you start by about age "+N+". Start later and it takes more than you said you could save. The goal hasn\u2019t changed. The path has to.";
+  svg.setAttribute("aria-label","Bar chart of monthly savings needed to reach $"+fmt(goal)+" by 65, by starting age. "+vd.textContent);
+}
+let _w=window.innerWidth<640;window.addEventListener("resize",()=>{const n=window.innerWidth<640;if(n!==_w){_w=n;drawRunway()}});
+["rg","rs"].forEach(id=>$(id).addEventListener("input",e=>{money(e.target);e.target.dataset.touched="1";drawRunway()}));
+
 /* simple page router */
 const VIEWS=["home","questionnaire","learn-more"];
 function route(){
   let h=(location.hash||"#home").slice(1);
-  let v=VIEWS.includes(h)?h:"home";
+  const lm=/^(lessons|lesson-[1-8]|declaration|honest)$/.test(h);
+  let v=VIEWS.includes(h)?h:(lm?"learn-more":"home");
   VIEWS.forEach(x=>{document.getElementById("view-"+x).hidden=(x!==v)});
   document.querySelectorAll(".nav-item").forEach(a=>a.classList.toggle("current",a.dataset.v===(h==="calculator"?"calc":v)));
   if(v==="questionnaire"){const g=$("g2a");if(!g.dataset.touched){g.value=$("cost").value}}
-  const target=(h==="video"||h==="calculator")?document.getElementById(h):null;
+  if(v==="learn-more"){const g=$("rg");if(!g.dataset.touched){const c=num($("cost").value);if(c)g.value=fmt(c*25)}drawRunway()}
+  const target=(h==="video"||h==="calculator"||lm)?document.getElementById(h):null;
   if(target)target.scrollIntoView(); else window.scrollTo(0,0);
 }
 $("g2a").addEventListener("input",e=>{e.target.dataset.touched="1"});
